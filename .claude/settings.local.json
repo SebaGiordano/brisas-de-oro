@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; $lines[1538..1545] | ForEach-Object { $_.Substring\\(0, [Math]::Min\\($_.Length, 300\\)\\) })",
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; $lines[1760..1778] | ForEach-Object { $_.Substring\\(0, [Math]::Min\\($_.Length, 300\\)\\) })",
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; $lines[3395..3425] | ForEach-Object { $_.Substring\\(0, [Math]::Min\\($_.Length, 300\\)\\) })",
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; $lines[1725..1765] | ForEach-Object { $_.Substring\\(0, [Math]::Min\\($_.Length, 200\\)\\) })",
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; \\($lines | Select-String \"hero-dot\"\\).Count)",
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; $lines | Select-String \"hero-dot\" | Select-Object -First 10 | ForEach-Object { $_.Line.Substring\\(0, [Math]::Min\\($_.Line.Length, 200\\)\\) })",
+      "PowerShell($lines = Get-Content \"c:\\\\Users\\\\Seba\\\\Desktop\\\\brisas-de-oro\\\\index.html\"; $lines | Select-String \"fotos/general/[234]|alqastatic\" | ForEach-Object { $_.LineNumber.ToString\\(\\) + \": \" + $_.Line.Substring\\(0, [Math]::Min\\($_.Line.Length, 150\\)\\) })"
+    ]
+  }
+}
